@@ -1,0 +1,6 @@
+{
+  "name": "Cloak Vault",
+  "description": "A privacy-first Android app hider and vault with a working calculator disguise, PIN lock, and private app launcher.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

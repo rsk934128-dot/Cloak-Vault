@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Cloak Vault</string>
+    <string name="launcher_mode_name">Cloak Home</string>
+    <string name="vault_tab">Vault</string>
+    <string name="apps_tab">Apps</string>
+    <string name="launcher_tab">Home Mode</string>
+    <string name="settings_tab">Settings</string>
+    <string name="cd_vault_hero">Encrypted vault banner</string>
+    <string name="cd_vault_empty">Empty vault illustration</string>
+    <string name="cd_app_icon">Application icon</string>
+    <string name="cd_lock_vault">Lock vault</string>
+    <string name="device_admin_desc">Enables system-level app hiding and vault protection without changing your default launcher.</string>
+    <string name="accessibility_service_label">Cloak Vault App Guard</string>
+    <string name="accessibility_service_desc">Detects when a protected app is opened so Cloak Vault can show your PIN or Calculator lock screen. Does not read screen content.</string>
+    <string name="guard_channel_name">App Lock Protection</string>
+    <string name="guard_notif_title">Cloak Vault Guard Active</string>
+    <string name="guard_notif_text">Protecting your locked &amp; hidden apps in the background.</string>
+    <string name="quick_tile_label">Cloak Guard</string>
+</resources>
